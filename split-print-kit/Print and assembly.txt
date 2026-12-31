@@ -1,0 +1,31 @@
+First Class helmet · four-piece print
+
+All STL coordinates are in millimeters. Each part is already turned onto a flat seam.
+The four pieces are separate print jobs. Rounded-up envelopes (X × Y × Z, mm) are
+  01 Upper front   196 × 182 × 121
+  02 Upper rear   196 × 179 × 112
+  03 Lower left   150 × 186 × 110
+  04 Lower right   150 × 186 × 110
+
+Fit and scale
+Print the included Brow Fit Ring at 100% first. Its inside opening measures about
+184 × 217 mm. Lower it over your head to brow level and check the clearance at
+the sides, forehead, and back. Allow space for any padding you plan to add.
+The ring checks one cross-section. Jaw length and face clearance depend on the wearer.
+Apply the same uniform scale to every part if you adjust the fit. Check the
+resulting dimensions against your printer, including space for a brim.
+
+Print
+A starting profile for a 0.4 mm nozzle is 0.2 mm layers and 3–4 perimeters.
+Preview supports under the raised crown blades, brow, and interior overhangs.
+The split planes give each piece a flat bed contact. Use a brim if the thin edges lift.
+
+Assembly
+Dry-fit the upper front to the upper rear, then join the two lower sections
+to the assembled upper shell. Left and right are from the wearer's perspective.
+Each of the eight paired sockets accepts a short piece of 1.75 mm filament
+at the original scale. Cut eight pins approximately 10 mm long. The sockets
+are 2.25 mm in diameter and 6.4 mm deep on each side. If you change scale,
+test the scaled socket diameter and trim the pins to suit.
+Use adhesive compatible with your chosen filament. Seat the pins, align the
+outside surfaces, and hold the seams together while the adhesive cures.
